@@ -1,1 +1,9 @@
-streamlit>=1.26.0
+streamlit>=1.40
+streamlit-folium>=0.22
+folium>=0.17
+plotly>=5.20
+geopandas>=0.14
+pyogrio>=0.7
+shapely>=2.0
+pandas>=2.0
+matplotlib>=3.8
